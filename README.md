@@ -25,9 +25,9 @@ Durante el desarrollo, me explicó la diferencia real entre React clásico (CSR)
 A la hora de depurar y revisar detalles técnicos de la versión 16, me recordó que tanto params como searchParams son promesas que requieren await antes de leer sus propiedades, y me explicó por qué error.js debe llevar obligatoriamente 'use client'. También me ayudó a detectar un fallo de rutas al colocar inicialmente la carpeta lib dentro de src/app en lugar de src/lib, lo que provocaba que no resolviera el alias @/lib/plantas.
 
 Algunos ejemplos de prompts:
-- *"Cuando se dice que con React el SEO es malo porque no sale nada en el F12, ¿es porque son todo Client Components o por el SSR?"*
-- *"Quiero hacer el proyecto sobre plantas de interior y exterior y sus cuidados. ¿Cómo dividimos las rutas y las fases para cumplir la rúbrica sin complicarlo de más?"*
-- *"¿Por qué me da error Module not found: Can't resolve '@/lib/plantas' si tengo la carpeta creada dentro de src?"*
+- Cuando se dice que con React el SEO es malo porque no sale nada en el F12, ¿es porque son todo Client Components o por el SSR?
+- Quiero hacer el proyecto sobre plantas de interior y exterior y sus cuidados. ¿Cómo dividimos las rutas y las fases para cumplir la rúbrica sin complicarlo de más?
+- ¿Por qué me da error Module not found: Can't resolve '@/lib/plantas' si tengo la carpeta creada dentro de src?
 
 
 ## Autopsia
