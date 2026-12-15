@@ -1,7 +1,7 @@
 # M6 · BOSS FINAL: VERDEVIVO — GUÍA BOTÁNICA
 Misión M6 · Boss Final: Next.js («Servidor y cliente, unidos por fin.») — Web Development I.
 
-**URL de producción (Vercel):** [Añadir aquí tu enlace de Vercel cuando lo despliegues]
+**URL de producción (Vercel):** https://m6-finalboss.vercel.app/
 
 
 ## Cómo probarlo
